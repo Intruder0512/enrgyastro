@@ -10,7 +10,7 @@ const BlogPost = require('../models/BlogPost');
 
 router.get('/', asyncHandler(async (req, res) => {
   const services = await Service.find({ isActive: true }).limit(6).sort('category');
-  res.render('home', { title: 'EnrgyAstro — Online & Offline Astrology Consultation', services });
+  res.render('home', { title: 'EnergyAstro — Online & Offline Astrology Consultation', services });
 }));
 
 router.get('/services', asyncHandler(async (req, res) => {

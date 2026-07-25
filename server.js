@@ -123,4 +123,4 @@ process.on('unhandledRejection', (reason) => {
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`EnrgyAstro running on port ${PORT}`));
+app.listen(PORT, () => console.log(`EnergyAstro running on port ${PORT}`));

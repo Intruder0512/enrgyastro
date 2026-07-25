@@ -56,7 +56,7 @@ function bookingConfirmationEmail({ user, appointment, service }) {
         <tr><td style="padding:6px 0;color:#766b80;">Status</td><td style="padding:6px 0;font-weight:bold;text-transform:capitalize;">${appointment.status}</td></tr>
       </table>
       <p>We'll confirm your slot shortly if it's still pending. You can view or manage this booking anytime from your dashboard.</p>
-      <p style="color:#766b80;font-size:0.85rem;margin-top:24px;">— EnrgyAstro</p>
+      <p style="color:#766b80;font-size:0.85rem;margin-top:24px;">— EnergyAstro</p>
     </div>
   `;
   const text = `Booking Confirmed\n\nService: ${service.name}\nDate: ${formatDate(appointment.date)}\nTime: ${appointment.slot}\nMode: ${appointment.mode}\nStatus: ${appointment.status}`;

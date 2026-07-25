@@ -1,7 +1,7 @@
 {
   "name": "enrgyastro",
   "version": "1.0.0",
-  "description": "EnrgyAstro - Online/Offline Astrology Consultation Platform (Kundli, Panchang, Matching, Palm Reading, Vastu, Appointment Booking)",
+  "description": "EnergyAstro - Online/Offline Astrology Consultation Platform (Kundli, Panchang, Matching, Palm Reading, Vastu, Appointment Booking)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

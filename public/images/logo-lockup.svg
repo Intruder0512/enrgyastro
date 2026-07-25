@@ -1,0 +1,15 @@
+<svg width="320" height="72" viewBox="0 0 320 72" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#591f68"/>
+      <stop offset="55%" stop-color="#7a2e8f"/>
+      <stop offset="100%" stop-color="#f5a623"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="68" height="68" rx="18" fill="url(#markGrad)"/>
+  <path d="M40,20 A16,16 0 1,0 40,52 A12.5,12.5 0 1,1 40,20 Z" fill="#fdfaf6"/>
+  <path d="M55,16 L57,21 L62,23 L57,25 L55,30 L53,25 L48,23 L53,21 Z" fill="#fdfaf6"/>
+  <text x="86" y="47" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="-0.5">
+    <tspan fill="#591f68">Energy</tspan><tspan fill="#f5a623">Astro</tspan>
+  </text>
+</svg>

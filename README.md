@@ -1,4 +1,4 @@
-# EnrgyAstro
+# EnergyAstro
 
 Personal astrology consultation platform — Kundli, Panchang, Kundli Matching, Palm Reading, and Vastu, with online/offline appointment booking. Built for a solo practitioner (single-admin model), inspired by AstroSage's feature set but scoped down for one person to run.
 

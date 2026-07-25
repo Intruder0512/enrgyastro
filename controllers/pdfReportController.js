@@ -33,12 +33,12 @@ exports.generate = async (req, res) => {
     ],
     template: {
       style: 'basic',
-      footer: 'EnrgyAstro — enrgyastro.com'
+      footer: 'EnergyAstro — energyastro.com'
     },
     report: {
       name: `${firstName} ${lastName} — Astrology Report`,
       caption: 'Personal Astrology Report',
-      brand_name: 'EnrgyAstro'
+      brand_name: 'EnergyAstro'
     }
   };
 
@@ -46,7 +46,7 @@ exports.generate = async (req, res) => {
     const pdfBuffer = await prokerala.getPersonalPdfReport(input, options);
     res.set({
       'Content-Type': 'application/pdf',
-      'Content-Disposition': `attachment; filename="EnrgyAstro-Report-${lastName || 'report'}.pdf"`
+      'Content-Disposition': `attachment; filename="EnergyAstro-Report-${lastName || 'report'}.pdf"`
     });
     return res.send(Buffer.from(pdfBuffer));
   } catch (err) {

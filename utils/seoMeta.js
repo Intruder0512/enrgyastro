@@ -1,4 +1,4 @@
-const SITE_NAME = 'EnrgyAstro';
+const SITE_NAME = 'EnergyAstro';
 const DEFAULT_DESCRIPTION = 'Personal Vedic astrology consultations — Kundli, Panchang, Kundli Matching, Palm Reading and Vastu, online or in person. Free Kundli, Numerology, and Daily Horoscope tools.';
 const DEFAULT_KEYWORDS = 'astrology consultation, online astrologer, kundli, panchang, vedic astrology, kundli matching, numerology, vastu consultation, palm reading, daily horoscope';
 
@@ -24,15 +24,15 @@ const ROUTE_META = {
     keywords: 'free astrology calculator, free kundli online, numerology calculator, dosha check online, birth chart generator'
   },
   '/blog': {
-    description: 'Astrology guides, Vedic insights, and updates from EnrgyAstro — learn about Kundli, Panchang, Vastu, and more.',
+    description: 'Astrology guides, Vedic insights, and updates from EnergyAstro — learn about Kundli, Panchang, Vastu, and more.',
     keywords: 'astrology blog, vedic astrology articles, kundli guide, vastu tips'
   },
   '/about': {
-    description: 'About EnrgyAstro — personal Vedic astrology consultations combining traditional methods with a modern, easy-to-book experience.',
+    description: 'About EnergyAstro — personal Vedic astrology consultations combining traditional methods with a modern, easy-to-book experience.',
     keywords: 'about enrgyastro, vedic astrologer profile'
   },
   '/contact': {
-    description: 'Get in touch with EnrgyAstro for astrology consultation queries — WhatsApp, Facebook, and Instagram.',
+    description: 'Get in touch with EnergyAstro for astrology consultation queries — WhatsApp, Facebook, and Instagram.',
     keywords: 'contact astrologer, astrology consultation whatsapp'
   },
   '/booking': {
