@@ -1,0 +1,15 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#591f68"/>
+      <stop offset="55%" stop-color="#7a2e8f"/>
+      <stop offset="100%" stop-color="#f5a623"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="46" fill="url(#logoGrad)"/>
+  <circle cx="100" cy="100" r="72" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2" stroke-dasharray="3 7"/>
+  <path d="M104,54 A42,42 0 1,0 104,146 A33,33 0 1,1 104,54 Z" fill="#fdfaf6"/>
+  <path d="M150,50 L154,61 L165,65 L154,69 L150,80 L146,69 L135,65 L146,61 Z" fill="#fdfaf6"/>
+  <circle cx="58" cy="146" r="3.5" fill="#fdfaf6" opacity="0.85"/>
+  <circle cx="146" cy="120" r="2.5" fill="#fdfaf6" opacity="0.7"/>
+</svg>

@@ -129,7 +129,11 @@ h3 { font-weight: 700; }
   background-clip: text;
   color: transparent;
   letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
 }
+.logo-icon { width: 32px; height: 32px; border-radius: 8px; flex-shrink: 0; }
 .logo span { color: var(--accent); -webkit-text-fill-color: var(--accent); }
 .main-nav { display: flex; align-items: center; gap: 24px; }
 .main-nav > a { color: var(--text); font-weight: 600; font-size: 0.94rem; position: relative; padding: 4px 0; }
