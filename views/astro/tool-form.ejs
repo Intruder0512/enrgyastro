@@ -1,4 +1,9 @@
 <section class="page-header"><div class="container"><h1><%= tool.label %></h1><p><%= tool.description %></p></div></section>
+<section class="container prose-page">
+  <% if (tool.content) { %>
+    <p><%= tool.content %></p>
+  <% } %>
+</section>
 <section class="container">
   <form method="POST" action="/dashboard/tool/<%= type %>" class="booking-form">
     <label>Date of Birth<input type="date" name="dob" required></label>
