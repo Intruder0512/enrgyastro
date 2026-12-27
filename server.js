@@ -2,7 +2,9 @@ require('dotenv').config();
 const express = require('express');
 const path = require('path');
 const session = require('express-session');
-const MongoStore = require('connect-mongo');
+// connect-mongo 6.x ships as an ESM package; its CJS build does not
+// auto-unwrap the default export the way 5.x did, so `.default` is required.
+const MongoStore = require('connect-mongo').default;
 const morgan = require('morgan');
 const helmet = require('helmet');
 const cookieParser = require('cookie-parser');
